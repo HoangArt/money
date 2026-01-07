@@ -1,0 +1,59 @@
+.card {
+    background: #141a2e;
+    border-radius: 16px;
+    padding: 20px;
+    border: none;
+}
+
+.card-balance {
+    background: linear-gradient(135deg, #5a5cff, #7b7dff);
+}
+
+.card-income h4 {
+    color: var(--income);
+}
+
+.card-expense h4 {
+    color: var(--expense);
+}
+
+.btn-add {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 28px;
+    background: #5a5cff;
+    color: #fff;
+    border: none;
+}
+
+.chart-card {
+    height: 350px;
+    padding: 16px;
+}
+
+.chart-card canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.app-footer {
+    margin-top: auto;
+    padding: 12px 0;
+    border-top: 1px solid #e5e7eb;
+    background: var(--card-bg, #fff);
+    color: #64748b;
+    font-size: 13px;
+}

@@ -1,0 +1,71 @@
+:root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --income: #16a34a;
+    --expense: #dc2626;
+}
+
+[data-theme="dark"] {
+    --bg: #0b1020;
+    --card: #141a2e;
+    --text: #ffffff;
+    --muted: #94a3b8;
+    --income: #4ade80;
+    --expense: #f87171;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+h1, h2, h3, h4, h5, h6, p, span {
+    color: var(--text);
+}
+
+.card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 20px;
+    border: none;
+}
+
+/* MODAL THEME */
+.modal-content {
+    background: var(--card);
+    color: var(--text);
+    border-radius: 16px;
+    border: none;
+}
+
+.modal-header,
+.modal-footer {
+    border-color: rgba(255,255,255,0.08);
+}
+
+/* INPUT / SELECT */
+.form-control,
+.form-select {
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.form-control::placeholder {
+    color: var(--muted);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: var(--bg);
+    color: var(--text);
+    box-shadow: none;
+    border-color: #5a5cff;
+}
+
+/* CLOSE BUTTON AUTO THEME */
+[data-theme="dark"] .btn-close {
+    filter: invert(1);
+}
